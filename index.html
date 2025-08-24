@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etch-A-Sketch</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="side">
+      <div class="title">
+        <h1 class="sans-serif">Etch-A-Sketch</h1>
+        <p>Press <code>`D`</code> to draw! Press <code>`E`</code> to Erase!</p>
+      </div>
+      <button class="reset-btn">Reset canvas</button>
+      <select class="canvas-size">
+        <option value="" disabled selected>Select canvas size!</option>
+        <option value="256">256 × 256</option>
+        <option value="128">128 × 128</option>
+        <option value="64">64 × 64</option>
+        <option value="32">32 × 32</option>
+        <option value="16">16 × 16</option>
+        <option value="8">8 × 8</option>
+      </select>
+    </div>
+    <div class="container" tabindex="0"></div>
+  </body>
+</html>

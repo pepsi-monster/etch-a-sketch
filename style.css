@@ -1,0 +1,47 @@
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  margin: 16px;
+}
+
+.side h1 {
+  margin-top: 0px;
+}
+
+.container {
+  margin-left: 16px;
+  width: 720px;
+  height: 720px;
+  border: 1px solid black;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.rows {
+  display: flex;
+  flex: 1;
+}
+
+.cells {
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.colored {
+  background-color: black;
+}
+
+.sans-serif {
+  font-family: Helvetica, sans-serif;
+}
+
+.cursor-pen {
+  cursor: url("img/cursor-pen.svg"), auto;
+}
+
+.cursor-eraser {
+  cursor: url("img/cursor-eraser.svg"), auto;
+}
