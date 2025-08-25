@@ -5,4 +5,16 @@ const getRandomRGB = () =>
 
 const result = getRandomRGB();
 
-console.log(result);
+n = 255;
+while (n > 0) {
+  n -= 255 / 10;
+  console.log(n);
+}
+
+str = "hsl(0, 10%, 100%)";
+
+function extractNumbers(str) {
+  return str.match(/\d+(\.\d+)?/g).map(Number);
+}
+
+console.log(getIntArr(str));

@@ -1,3 +1,13 @@
+:root {
+  --font-sans: Helvetica, sans-serif;
+}
+
+h1,
+p,
+label {
+  font-family: var(--font-sans);
+}
+
 body {
   display: flex;
   justify-content: center;
@@ -5,8 +15,26 @@ body {
   margin: 16px;
 }
 
+.side p {
+  margin-bottom: 4px;
+}
 .side h1 {
   margin-top: 0px;
+}
+
+.side button {
+  font-size: 16px;
+}
+
+#canvas-size {
+  margin-top: 0px;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+.drawing-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .container {
@@ -28,10 +56,6 @@ body {
 .cells {
   box-sizing: border-box;
   flex: 1;
-}
-
-.colored {
-  background-color: black;
 }
 
 .sans-serif {

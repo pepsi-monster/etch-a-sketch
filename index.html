@@ -10,19 +10,36 @@
   <body>
     <div class="side">
       <div class="title">
-        <h1 class="sans-serif">Etch-A-Sketch</h1>
+        <h1>Etch-A-Sketch</h1>
         <p>Press <code>`D`</code> to draw! Press <code>`E`</code> to Erase!</p>
       </div>
-      <button class="reset-btn">Reset canvas</button>
-      <select class="canvas-size">
-        <option value="" disabled selected>Select canvas size!</option>
-        <option value="256">256 × 256</option>
-        <option value="128">128 × 128</option>
-        <option value="64">64 × 64</option>
-        <option value="32">32 × 32</option>
-        <option value="16">16 × 16</option>
-        <option value="8">8 × 8</option>
-      </select>
+      <div class="drawing-options">
+        <form id="coloring-mode">
+          <p>Choose coloring mode:</p>
+          <label>
+            <input type="radio" name="coloring" value="black" checked />
+            Black
+          </label>
+          <label>
+            <input type="radio" name="coloring" value="multi-color" />
+            Multi color
+          </label>
+          <label>
+            <input type="radio" name="coloring" value="black-shade" />
+            Darken
+          </label>
+        </form>
+        <p>Canvas size:</p>
+        <select id="canvas-size">
+          <option value="256">256 × 256</option>
+          <option value="128" selected>128 × 128</option>
+          <option value="64">64 × 64</option>
+          <option value="32">32 × 32</option>
+          <option value="16">16 × 16</option>
+          <option value="8">8 × 8</option>
+        </select>
+        <button id="reset-btn">Reset canvas</button>
+      </div>
     </div>
     <div class="container" tabindex="0"></div>
   </body>
